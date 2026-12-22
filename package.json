@@ -110,12 +110,6 @@
     "unit-test": "npx vitest",
     "verify": "npx vitest run && npm run test"
   },
-  "dependencies": {
-    "@babel/parser": "^7.26.10",
-    "@babel/traverse": "^7.26.10",
-    "@babel/types": "^7.26.10",
-    "lodash": "^4.17.23"
-  },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@rollup/plugin-commonjs": "^28.0.3",
@@ -123,7 +117,6 @@
     "@rollup/plugin-terser": "^0.4.4",
     "@rollup/plugin-typescript": "^12.1.2",
     "@tsconfig/svelte": "^5.0.4",
-    "@types/lodash": "^4.17.16",
     "@types/mocha": "^10.0.10",
     "@types/node": "^22.13.10",
     "@types/sinon": "^17.0.3",
